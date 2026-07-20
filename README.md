@@ -126,8 +126,3 @@ This tool is provided for **educational and authorized security research purpose
 
 
 
-## Acknowledgments
-
-- Chromium Project for open-source browser architecture documentation
-- PyCryptodome team for the AES-GCM implementation
-- Windows DPAPI documentation (Microsoft Learn)
