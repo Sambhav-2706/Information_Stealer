@@ -124,13 +124,7 @@ Chrome introduced **App-Bound Encryption** in 2024 (v20 prefix). The encryption 
 
 This tool is provided for **educational and authorized security research purposes only**. Unauthorized access to credentials you do not own is illegal under the Computer Fraud and Abuse Act (CFAA) and similar legislation worldwide. Always obtain explicit permission before analyzing systems you do not administer.
 
----
 
-## License
-
-MIT License — See `LICENSE` for details.
-
----
 
 ## Acknowledgments
 
